@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.log
+private/
+personal/
+private_cvs/
+exports/
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db

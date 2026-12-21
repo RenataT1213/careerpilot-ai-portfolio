@@ -1,105 +1,80 @@
 # CareerPilot AI
 
-**AI-powered career preparation assistant | MVP v0.1.0**
+**Your AI-powered career companion | v0.2.0**
 
-CareerPilot AI is a modular, instruction-driven AI assistant designed to support candidates throughout their career journey — from CV preparation and job matching to interview practice, professional networking, learning plans, and long-term career development.
-
-## Project Overview
-
-The project explores how structured AI instructions can deliver consistent, practical, and responsible career guidance across different industries and experience levels.
-
-**Current status:** Conversational MVP developed and manually tested in ChatGPT. Private plugin installation and runtime execution have not yet been validated.
+CareerPilot AI is a modular career development assistant
+designed to help professionals navigate their career journey.
 
 ## Core Features
 
 | Module | Description |
 |---|---|
-| CV Builder & Analyzer | Creates, reviews, and tailors CV content while identifying missing information |
-| Job Match Analyzer | Compares candidate evidence with job requirements and identifies skill gaps |
-| Interview Coach | Conducts interactive interview practice with one question at a time |
-| LinkedIn Career Assistant | Helps optimize professional profiles and draft personalized recruiter messages |
-| Career Development Advisor | Creates skills gap analyses, learning plans, and budget-aware course recommendations |
-| Career Roadmap | Builds structured career development plans with milestones and contingency options |
+| Professional CV Writing & Optimization | Create, review and tailor professional CVs |
+| Intelligent Job Matching | Compare candidate qualifications with job requirements |
+| Interview Preparation & Coaching | Practice interviews and receive actionable feedback |
+| LinkedIn & Personal Branding | Improve professional profiles and recruiter messages |
+| Career Development & Upskilling | Create personalized learning plans |
+| Strategic Career Roadmap | Build realistic career development strategies |
+| Smart Job Search & Daily Alerts | Find relevant job opportunities and prepare personalized reports |
 
-## How It Works
+## Personalized Job Search
 
-CareerPilot AI uses a shared instruction framework to:
+Users define their own preferences, including:
 
-1. Identify the user's career-related objective.
-2. Collect only essential context.
-3. Distinguish supplied facts from assumptions and missing evidence.
-4. Activate the relevant conversational module.
-5. Provide practical, structured recommendations.
-6. Encourage verification before using generated content in real applications.
+- Target roles and industries
+- Location and work arrangements
+- Salary expectations
+- Employment type and seniority
+- Preferred report schedule
 
-The MVP does not use a backend server, database, external authentication, or automated third-party integrations.
+Search and scheduled reports require compatible
+platform capabilities. No personal preferences are
+hardcoded into the project.
 
-## Repository Structure
+## Free Version
 
-```text
-careerpilot-ai/
-├── plugin.json
-├── skills/
-│   └── careerpilot/
-│       └── SKILL.md
-├── tests/
-│   ├── test_cases.md
-│   └── evaluation_results.md
-├── .gitignore
-└── README.md
-```
+Copy the instructions from:
 
-## MVP Evaluation
+`prompts/careerpilot_free_version.md`
 
-Six modules were evaluated through manual conversational tests using fictional candidate profiles and job postings.
+Paste them into ChatGPT to use CareerPilot AI
+without installing a plugin.
 
-| Module | Manual score |
-|---|---:|
-| CV Builder & Analyzer | 23/25 |
-| Job Match Analyzer | 23/25 |
-| Interview Coach | 23/25 |
-| LinkedIn Career Assistant | 23/25 |
-| Career Development Advisor | 24/25 |
-| Career Roadmap | 25/25 |
-| **Total** | **141/150 (94%)** |
+## Privacy and Responsible AI
 
-These scores represent indicative assessments of selected responses. They are **not** independent reliability metrics or evidence of successful plugin installation.
+- No fabricated experience or qualifications
+- No automatic job applications
+- No private CVs or personal data in the repository
+- Transparent handling of missing information
+- Fictional examples and test scenarios
+- User review before external actions
 
-Detailed scenarios and evaluation notes are available in the `tests/` directory.
+## Technology
 
-## Responsible AI and Privacy
+- Agent instructions and prompt engineering
+- Modular conversational workflows
+- JSON plugin configuration
+- Markdown documentation
+- Host-provided web search and scheduling, when available
 
-CareerPilot AI follows several design principles:
+## Project Status
 
-- Do not fabricate professional experience, qualifications, achievements, or skills.
-- Clearly distinguish confirmed information from missing evidence.
-- Avoid presenting estimated job-match scores as real ATS results.
-- Minimize collection of personal information.
-- Use fictional or anonymized data in examples and testing.
-- Verify external learning resources before presenting their availability or pricing as current facts.
-- Avoid guarantees of employment, promotion, or certification.
+Version 0.1.0 underwent initial manual conversational
+evaluation across six modules.
 
-No real candidate CVs or personal records are intended to be stored in this repository.
+Version 0.2.0 introduces job search and daily alert
+instructions. Runtime validation of these new
+capabilities is pending.
 
-## Known Limitations
-
-- The current version is an instruction-based conversational prototype.
-- Plugin installation and automatic skill loading have not been validated.
-- PDF/DOCX export quality has not been tested.
-- Live job listings, ATS systems, LinkedIn, and course platforms are not integrated.
-- Initial evaluation covers a small number of fictional scenarios.
-- AI-generated recommendations require user review.
+The repository does not include a standalone backend,
+job database or independent scheduling service.
 
 ## Roadmap
 
-- **v0.1.1:** Improve privacy guidance, placeholder checks, and consistency of module outputs.
-- **v0.2.0:** Expand testing across industries, languages, and edge cases.
-- **Future:** Explore document export, verified learning resources, and supported integrations.
+- [x] Core career assistance modules
+- [x] Free ChatGPT prompt
+- [x] Job search and daily alert instructions
+- [ ] Runtime testing of version 0.2.0
+- [ ] Dedicated user dashboard
+- [ ] Optional email notifications
 
-## Project Purpose
-
-CareerPilot AI was developed as a practical AI portfolio project focused on prompt engineering, modular assistant design, responsible AI behavior, conversational workflow design, and manual quality evaluation.
-
-## License
-
-No open-source license has been assigned at this stage
