@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "careerpilot-ai",
+  "version": "0.1.0",
+  "description": "Practical career development and job application guidance through six coordinated conversational modules.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "CareerPilot AI",
+        "shortDescription": "Your practical career guide",
+        "longDescription": "A minimal skills-only assistant for CVs, job matching, interview practice, LinkedIn drafts, learning paths, and career roadmaps. Uses information supplied in conversation; provides no external integrations or automated application submission.",
+        "capabilities": [],
+        "defaultPrompt": "Help me choose a career task and ask for the essential information to get started."
+      }
+    }
+  }
+}
